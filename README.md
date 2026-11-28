@@ -90,9 +90,9 @@ If you are curious to know what the nickname means, it came from a movie named W
 <!--RECENT_ACTIVITY:end-->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-10%2C123%20hrs%2023%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-10%2C133%20hrs%2039%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C272%20hrs%2057%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C276%20hrs%2034%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -121,48 +121,48 @@ Sunday                   994 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 19 hrs 17 mins      ████████░░░░░░░░░░░░░░░░░   30.56 % 
-Other                    16 hrs 14 mins      ██████░░░░░░░░░░░░░░░░░░░   25.74 % 
-JSON                     7 hrs 19 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.60 % 
-Python                   5 hrs 44 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.11 % 
-sh                       3 hrs 23 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.37 % 
+Markdown                 19 hrs 17 mins      ███████░░░░░░░░░░░░░░░░░░   28.89 % 
+Other                    16 hrs 34 mins      ██████░░░░░░░░░░░░░░░░░░░   24.82 % 
+sh                       11 hrs 23 mins      ████░░░░░░░░░░░░░░░░░░░░░   17.07 % 
+Python                   5 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.67 % 
+JSON                     4 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.38 % 
 
 🔥 Editors: 
-OMP                      17 hrs 52 mins      ███████░░░░░░░░░░░░░░░░░░   28.34 % 
-Chrome                   10 hrs 55 mins      ████░░░░░░░░░░░░░░░░░░░░░   17.32 % 
-Telegram                 10 hrs 26 mins      ████░░░░░░░░░░░░░░░░░░░░░   16.54 % 
-Antigravity CLI          7 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.84 % 
-Claude Code              5 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.27 % 
+Chrome                   17 hrs 56 mins      ███████░░░░░░░░░░░░░░░░░░   26.87 % 
+OMP                      17 hrs 52 mins      ███████░░░░░░░░░░░░░░░░░░   26.79 % 
+Telegram                 10 hrs 20 mins      ████░░░░░░░░░░░░░░░░░░░░░   15.50 % 
+Antigravity CLI          7 hrs 49 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.73 % 
+Zed                      3 hrs 49 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.74 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 54 hrs 6 mins (85.75%)
+⏱ AI Coding Time: 53 hrs 34 mins (80.27%)
 
-✍️ 27,048 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 21,844 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 831,526,388 Input Tokens, 3,889,070 Output Tokens
+🔤 880,369,215 Input Tokens, 3,766,032 Output Tokens
 
-💵 $7079.20 Estimated AI Cost This Week
+💵 $7329.12 Estimated AI Cost This Week
 
-🧠 7321 AI Sessions, 1691 AI Prompts
+🧠 8006 AI Sessions, 1814 AI Prompts
 
-GPT                      13,711 lines        ██████████████████░░░░░░░   72.33 % 
-OMP                      3,873 lines         █████░░░░░░░░░░░░░░░░░░░░   20.43 % 
-Codex-Vscode             1,168 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   06.16 % 
-Max                      135 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.71 % 
-CP                       69 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
+GPT                      13,687 lines        ██████████████████░░░░░░░   73.51 % 
+OMP                      4,651 lines         ██████░░░░░░░░░░░░░░░░░░░   24.98 % 
+Max                      135 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.73 % 
+Sonnet                   77 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
+CP                       69 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 456 characters per prompt
+📝 Concise Prompter — average 328 characters per prompt
 🎯 One-Shot Prompter — average 0 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
-
+ Last Updated on 28/11/2026 21:18:47 UTC
 <!--END_SECTION:waka-->
 
 **:pushpin: Pinned Repos**
