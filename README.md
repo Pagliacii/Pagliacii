@@ -90,9 +90,9 @@ If you are curious to know what the nickname means, it came from a movie named W
 <!--RECENT_ACTIVITY:end-->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-10%2C152%20hrs%2028%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-10%2C156%20hrs%209%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C296%20hrs%2056%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C306%20hrs%2024%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -121,48 +121,48 @@ Sunday                   1062 commits        █████░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    17 hrs 11 mins      ███████░░░░░░░░░░░░░░░░░░   27.69 % 
-sh                       13 hrs 32 mins      █████░░░░░░░░░░░░░░░░░░░░   21.79 % 
-Markdown                 11 hrs 52 mins      █████░░░░░░░░░░░░░░░░░░░░   19.13 % 
-Image (png)              4 hrs 31 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.27 % 
-JSON                     3 hrs 37 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.83 % 
+Other                    23 hrs 10 mins      ████████░░░░░░░░░░░░░░░░░   33.76 % 
+sh                       14 hrs 40 mins      █████░░░░░░░░░░░░░░░░░░░░   21.39 % 
+Markdown                 11 hrs 25 mins      ████░░░░░░░░░░░░░░░░░░░░░   16.66 % 
+Image (png)              4 hrs 31 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.59 % 
+Python                   3 hrs 37 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.29 % 
 
 🔥 Editors: 
-Chrome                   24 hrs 27 mins      ██████████░░░░░░░░░░░░░░░   39.38 % 
-Antigravity CLI          11 hrs 45 mins      █████░░░░░░░░░░░░░░░░░░░░   18.92 % 
-OMP                      9 hrs 23 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.13 % 
-Antigravity Desktop      4 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.62 % 
-Zed                      3 hrs 49 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
+Chrome                   27 hrs 51 mins      ██████████░░░░░░░░░░░░░░░   40.58 % 
+Antigravity CLI          11 hrs 35 mins      ████░░░░░░░░░░░░░░░░░░░░░   16.88 % 
+Antigravity Desktop      9 hrs 33 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.92 % 
+OMP                      7 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.79 % 
+Zed                      3 hrs 49 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.58 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 45 hrs 17 mins (72.92%)
+⏱ AI Coding Time: 51 hrs 53 mins (75.6%)
 
-✍️ 18,819 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 19,922 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 601,626,471 Input Tokens, 2,956,777 Output Tokens
+🔤 537,770,864 Input Tokens, 2,943,716 Output Tokens
 
-💵 $5075.55 Estimated AI Cost This Week
+💵 $4378.73 Estimated AI Cost This Week
 
-🧠 5181 AI Sessions, 1489 AI Prompts
+🧠 4774 AI Sessions, 1587 AI Prompts
 
-GPT                      15,885 lines        ██████████████████████░░░   88.67 % 
-OMP                      1,884 lines         ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
-Sonnet                   77 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
-CP                       69 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
+GPT                      17,048 lines        ██████████████████████░░░   89.64 % 
+OMP                      1,881 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   09.89 % 
+Sonnet                   77 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 % 
+CP                       12 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 408 characters per prompt
+📝 Concise Prompter — average 390 characters per prompt
 🎯 One-Shot Prompter — average 0 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
-
+ Last Updated on 02/12/2026 21:27:38 UTC
 <!--END_SECTION:waka-->
 
 **:pushpin: Pinned Repos**
