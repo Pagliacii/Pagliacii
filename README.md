@@ -121,48 +121,47 @@ Sunday                   1124 commits        █████░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    26 hrs 43 mins      ██████████░░░░░░░░░░░░░░░   39.64 % 
-sh                       14 hrs 6 mins       █████░░░░░░░░░░░░░░░░░░░░   20.92 % 
-Markdown                 10 hrs 56 mins      ████░░░░░░░░░░░░░░░░░░░░░   16.24 % 
-Python                   4 hrs 34 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.79 % 
-Image (png)              3 hrs 31 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.23 % 
+Other                    31 hrs 57 mins      ████████████░░░░░░░░░░░░░   46.63 % 
+Markdown                 14 hrs 57 mins      █████░░░░░░░░░░░░░░░░░░░░   21.81 % 
+sh                       6 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.90 % 
+Python                   4 hrs 43 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
+Image (png)              3 hrs 31 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.14 % 
 
 🔥 Editors: 
-Chrome                   26 hrs 35 mins      ██████████░░░░░░░░░░░░░░░   39.43 % 
-Antigravity Desktop      19 hrs 54 mins      ███████░░░░░░░░░░░░░░░░░░   29.53 % 
-OMP                      5 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.47 % 
-Antigravity CLI          4 hrs 16 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.35 % 
-Zsh                      3 hrs 15 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.83 % 
+Chrome                   23 hrs 16 mins      ████████░░░░░░░░░░░░░░░░░   33.95 % 
+Antigravity Desktop      19 hrs 54 mins      ███████░░░░░░░░░░░░░░░░░░   29.04 % 
+Telegram                 6 hrs 24 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.36 % 
+OMP                      5 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.35 % 
+Antigravity CLI          4 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.15 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 52 hrs 2 mins (77.2%)
+⏱ AI Coding Time: 59 hrs 25 mins (86.69%)
 
-✍️ 19,594 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 18,913 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 333,839,997 Input Tokens, 2,197,464 Output Tokens
+🔤 283,072,879 Input Tokens, 1,980,859 Output Tokens
 
-💵 $2715.12 Estimated AI Cost This Week
+💵 $2530.02 Estimated AI Cost This Week
 
-🧠 2978 AI Sessions, 1249 AI Prompts
+🧠 2313 AI Sessions, 1184 AI Prompts
 
-GPT                      18,041 lines        ████████████████████████░   95.46 % 
-OMP                      782 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   04.14 % 
-Sonnet                   77 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
+GPT                      18,215 lines        █████████████████████████   98.41 % 
+OMP                      295 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Antigravity-Cli          0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 412 characters per prompt
-🎯 One-Shot Prompter — average 0 prompts per session
+📝 Concise Prompter — average 419 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
-
+ Last Updated on 05/12/2026 21:18:52 UTC
 <!--END_SECTION:waka-->
 
 **:pushpin: Pinned Repos**
