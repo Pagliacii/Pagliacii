@@ -90,9 +90,9 @@ If you are curious to know what the nickname means, it came from a movie named W
 <!--RECENT_ACTIVITY:end-->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-10%2C219%20hrs%2031%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-10%2C231%20hrs%2059%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C437%20hrs%2028%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C452%20hrs%2035%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -121,48 +121,48 @@ Sunday                   866 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    47 hrs 12 mins      ███████████████░░░░░░░░░░   60.78 % 
-Markdown                 7 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.07 % 
-sh                       6 hrs 21 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.18 % 
-Python                   4 hrs 31 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.82 % 
-Rust                     4 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.47 % 
+Other                    44 hrs 54 mins      █████████████░░░░░░░░░░░░   50.44 % 
+Markdown                 12 hrs 24 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.95 % 
+sh                       6 hrs 28 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.27 % 
+Python                   5 hrs 49 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.55 % 
+Rust                     5 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.79 % 
 
 🔥 Editors: 
-Antigravity Desktop      32 hrs 41 mins      ███████████░░░░░░░░░░░░░░   42.08 % 
-Codex Vscode             14 hrs 52 mins      █████░░░░░░░░░░░░░░░░░░░░   19.16 % 
-Chrome                   10 hrs 56 mins      ████░░░░░░░░░░░░░░░░░░░░░   14.09 % 
-Telegram                 8 hrs 11 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.54 % 
-OMP                      3 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 % 
+Antigravity Desktop      31 hrs 55 mins      █████████░░░░░░░░░░░░░░░░   35.87 % 
+Codex Vscode             16 hrs 29 mins      █████░░░░░░░░░░░░░░░░░░░░   18.52 % 
+Chrome                   12 hrs 46 mins      ████░░░░░░░░░░░░░░░░░░░░░   14.35 % 
+Telegram                 9 hrs 47 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.00 % 
+OMP                      6 hrs 22 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.16 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 74 hrs 45 mins (96.26%)
+⏱ AI Coding Time: 86 hrs 16 mins (96.92%)
 
-✍️ 9,797 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 13,171 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 131,566,197 Input Tokens, 2,834,411 Output Tokens
+🔤 196,924,215 Input Tokens, 3,454,086 Output Tokens
 
-💵 $1297.71 Estimated AI Cost This Week
+💵 $1844.28 Estimated AI Cost This Week
 
-🧠 1135 AI Sessions, 1612 AI Prompts
+🧠 1751 AI Sessions, 2103 AI Prompts
 
-GPT                      9,493 lines         █████████████████████████   99.46 % 
-Cp                       52 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+GPT                      12,083 lines        ███████████████████████░░   93.53 % 
+OMP                      780 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   06.04 % 
+Cp                       52 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 % 
+Codex-Cli                4 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Antigravity-Cli          0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,065 characters per prompt
+📄 Detailed Prompter — average 1,351 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
-
+ Last Updated on 17/12/2026 21:24:30 UTC
 <!--END_SECTION:waka-->
 
 **:pushpin: Pinned Repos**
