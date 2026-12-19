@@ -82,11 +82,11 @@ If you are curious to know what the nickname means, it came from a movie named W
 :zap: **Recent Activity:**
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh)<br>
-2. ⭐ Starred [Lularible/ptp-book](https://github.com/Lularible/ptp-book)<br>
-3. ⭐ Starred [mars-base/rime-input-method-guide](https://github.com/mars-base/rime-input-method-guide)<br>
-4. ⭐ Starred [anomalyco/rune](https://github.com/anomalyco/rune)<br>
-5. ⬆️ Pushed undefined commit(s) to [Pagliacii/Pagliacii](https://github.com/Pagliacii/Pagliacii)<br>
+1. ⬆️ Pushed undefined commit(s) to [Pagliacii/Pagliacii](https://github.com/Pagliacii/Pagliacii)<br>
+2. ⭐ Starred [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh)<br>
+3. ⭐ Starred [Lularible/ptp-book](https://github.com/Lularible/ptp-book)<br>
+4. ⭐ Starred [mars-base/rime-input-method-guide](https://github.com/mars-base/rime-input-method-guide)<br>
+5. ⭐ Starred [anomalyco/rune](https://github.com/anomalyco/rune)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--START_SECTION:waka-->
