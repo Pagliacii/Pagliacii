@@ -82,11 +82,11 @@ If you are curious to know what the nickname means, it came from a movie named W
 :zap: **Recent Activity:**
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [tw93/Waza](https://github.com/tw93/Waza)<br>
-2. ⬆️ Pushed undefined commit(s) to [Pagliacii/Pagliacii](https://github.com/Pagliacii/Pagliacii)<br>
-3. ⭐ Starred [dsmurrell/onkey](https://github.com/dsmurrell/onkey)<br>
+1. ⬆️ Pushed undefined commit(s) to [Pagliacii/Pagliacii](https://github.com/Pagliacii/Pagliacii)<br>
+2. ⭐ Starred [morganlinton/BeautifulRust](https://github.com/morganlinton/BeautifulRust)<br>
+3. ⭐ Starred [tw93/Waza](https://github.com/tw93/Waza)<br>
 4. ⬆️ Pushed undefined commit(s) to [Pagliacii/Pagliacii](https://github.com/Pagliacii/Pagliacii)<br>
-5. ⭐ Starred [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh)<br>
+5. ⭐ Starred [dsmurrell/onkey](https://github.com/dsmurrell/onkey)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--START_SECTION:waka-->
