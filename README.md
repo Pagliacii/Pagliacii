@@ -90,9 +90,9 @@ If you are curious to know what the nickname means, it came from a movie named W
 <!--RECENT_ACTIVITY:end-->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-10%2C255%20hrs%2057%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-10%2C259%20hrs%2039%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C493%20hrs%2051%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C504%20hrs%2059%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -121,48 +121,48 @@ Sunday                   871 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    33 hrs 49 mins      ██████████░░░░░░░░░░░░░░░   41.87 % 
-Markdown                 13 hrs 48 mins      ████░░░░░░░░░░░░░░░░░░░░░   17.10 % 
-TypeScript               4 hrs 44 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.86 % 
-Python                   4 hrs 39 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.77 % 
-sh                       4 hrs 32 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
+Other                    39 hrs 18 mins      ████████████░░░░░░░░░░░░░   47.42 % 
+Markdown                 12 hrs 37 mins      ████░░░░░░░░░░░░░░░░░░░░░   15.22 % 
+TypeScript               4 hrs 48 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.80 % 
+Image (png)              4 hrs 8 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
+JavaScript               3 hrs 51 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.66 % 
 
 🔥 Editors: 
-Antigravity Desktop      27 hrs 47 mins      █████████░░░░░░░░░░░░░░░░   34.42 % 
-Chrome                   16 hrs 25 mins      █████░░░░░░░░░░░░░░░░░░░░   20.33 % 
-OMP                      12 hrs 21 mins      ████░░░░░░░░░░░░░░░░░░░░░   15.30 % 
-Antigravity CLI          9 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.61 % 
-Codex CLI                5 hrs 57 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.39 % 
+Antigravity Desktop      25 hrs 13 mins      ████████░░░░░░░░░░░░░░░░░   30.42 % 
+Chrome                   14 hrs 6 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.02 % 
+OMP                      14 hrs 4 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.98 % 
+Antigravity CLI          11 hrs 59 mins      ████░░░░░░░░░░░░░░░░░░░░░   14.47 % 
+Codex CLI                9 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 76 hrs 10 mins (94.31%)
+⏱ AI Coding Time: 79 hrs 21 mins (95.73%)
 
-✍️ 25,109 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 24,823 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 378,212,617 Input Tokens, 8,463,108 Output Tokens
+🔤 422,432,289 Input Tokens, 8,567,004 Output Tokens
 
-💵 $3208.03 Estimated AI Cost This Week
+💵 $3515.91 Estimated AI Cost This Week
 
-🧠 3829 AI Sessions, 2798 AI Prompts
+🧠 4204 AI Sessions, 3209 AI Prompts
 
-GPT                      16,025 lines        ███████████████████░░░░░░   77.26 % 
-OMP                      4,717 lines         ██████░░░░░░░░░░░░░░░░░░░   22.74 % 
+GPT                      15,657 lines        ███████████████████░░░░░░   76.54 % 
+OMP                      4,800 lines         ██████░░░░░░░░░░░░░░░░░░░   23.46 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Antigravity-Cli          0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,248 characters per prompt
+📄 Detailed Prompter — average 1,335 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
-
+ Last Updated on 22/12/2026 21:24:55 UTC
 <!--END_SECTION:waka-->
 
 **:pushpin: Pinned Repos**
