@@ -90,9 +90,9 @@ If you are curious to know what the nickname means, it came from a movie named W
 <!--RECENT_ACTIVITY:end-->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-10%2C287%20hrs%2054%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-10%2C292%20hrs%2022%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C575%20hrs%2029%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C589%20hrs%2056%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -121,48 +121,48 @@ Sunday                   871 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    57 hrs 17 mins      ████████████████░░░░░░░░░   64.16 % 
-Python                   9 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.41 % 
-sh                       5 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
-Image (png)              3 hrs 39 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 % 
-Markdown                 3 hrs 27 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.88 % 
+Other                    59 hrs 39 mins      ████████████████░░░░░░░░░   65.15 % 
+Python                   12 hrs 2 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.14 % 
+sh                       4 hrs 46 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.21 % 
+Image (png)              2 hrs 31 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.75 % 
+Markdown                 2 hrs 30 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.74 % 
 
 🔥 Editors: 
-Antigravity CLI          15 hrs 56 mins      ████░░░░░░░░░░░░░░░░░░░░░   17.86 % 
-Codex CLI                15 hrs 26 mins      ████░░░░░░░░░░░░░░░░░░░░░   17.30 % 
-Antigravity Desktop      12 hrs 52 mins      ████░░░░░░░░░░░░░░░░░░░░░   14.43 % 
-Codex Vscode             12 hrs 46 mins      ████░░░░░░░░░░░░░░░░░░░░░   14.30 % 
-OMP                      8 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
+Antigravity CLI          13 hrs 18 mins      ████░░░░░░░░░░░░░░░░░░░░░   14.53 % 
+Neovim                   12 hrs 59 mins      ████░░░░░░░░░░░░░░░░░░░░░   14.19 % 
+Codex Vscode             12 hrs 46 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.94 % 
+Antigravity Desktop      11 hrs 27 mins      ███░░░░░░░░░░░░░░░░░░░░░░   12.51 % 
+Codex CLI                11 hrs 25 mins      ███░░░░░░░░░░░░░░░░░░░░░░   12.48 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 85 hrs 14 mins (95.48%)
+⏱ AI Coding Time: 87 hrs 32 mins (95.59%)
 
-✍️ 12,531 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 14,507 lines written by AI, 10 lines written by hand (99.93% AI-written)
 
-🔤 293,882,845 Input Tokens, 4,306,798 Output Tokens
+🔤 373,805,827 Input Tokens, 5,281,407 Output Tokens
 
-💵 $2560.56 Estimated AI Cost This Week
+💵 $3420.90 Estimated AI Cost This Week
 
-🧠 2649 AI Sessions, 3024 AI Prompts
+🧠 3341 AI Sessions, 2963 AI Prompts
 
-GPT                      4,614 lines         ███████████████████████░░   92.35 % 
-OMP                      221 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   04.42 % 
-Codex-Vscode             161 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.22 % 
+GPT                      6,671 lines         ████████████████████████░   95.71 % 
+Codex-Vscode             161 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.31 % 
+OMP                      138 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.98 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,094 characters per prompt
+🤖 AI-Driven — 99.93% of written lines came from AI
+📚 Verbose Prompter — average 2,284 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🚀 High AI Trust — 0.07% of changed lines were hand-edited
 ```
 
 
-
+ Last Updated on 29/12/2026 21:30:42 UTC
 <!--END_SECTION:waka-->
 
 **:pushpin: Pinned Repos**
