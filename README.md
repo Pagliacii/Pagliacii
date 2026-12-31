@@ -83,10 +83,10 @@ If you are curious to know what the nickname means, it came from a movie named W
 
 <!--RECENT_ACTIVITY:start-->
 1. ⬆️ Pushed undefined commit(s) to [Pagliacii/Pagliacii](https://github.com/Pagliacii/Pagliacii)<br>
-2. ⬆️ Pushed undefined commit(s) to [Pagliacii/dotfiles](https://github.com/Pagliacii/dotfiles)<br>
-3. ⭐ Starred [0x2E/fusion](https://github.com/0x2E/fusion)<br>
-4. ⭐ Starred [TwiN/gatus](https://github.com/TwiN/gatus)<br>
-5. ⬆️ Pushed undefined commit(s) to [Pagliacii/Pagliacii](https://github.com/Pagliacii/Pagliacii)<br>
+2. ⬆️ Pushed undefined commit(s) to [Pagliacii/Pagliacii](https://github.com/Pagliacii/Pagliacii)<br>
+3. ⬆️ Pushed undefined commit(s) to [Pagliacii/Pagliacii](https://github.com/Pagliacii/Pagliacii)<br>
+4. ⬆️ Pushed undefined commit(s) to [Pagliacii/dotfiles](https://github.com/Pagliacii/dotfiles)<br>
+5. ⭐ Starred [0x2E/fusion](https://github.com/0x2E/fusion)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--START_SECTION:waka-->
